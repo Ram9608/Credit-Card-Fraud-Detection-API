@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pyngrok
+nest-asyncio
+pandas
+numpy
+scikit-learn
+joblib
